@@ -32,4 +32,5 @@ Welcome to the MyBookLive-buildroot wiki!
     #make linux-gconfig
 
     # After adjusting all build options you should make the top level target
+    # You should never use make -jN with Buildroot: Instead, configure the BR2_JLEVEL option
     make
