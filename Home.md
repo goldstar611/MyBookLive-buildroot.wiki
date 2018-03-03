@@ -1,11 +1,10 @@
 Welcome to the MyBookLive-buildroot wiki!
 
     # Install some dependencies to get started (taken from sample vagrant file)
-    sudo apt-get -q update
-    sudo apt-get purge -q -y snapd lxcfs lxd ubuntu-core-launcher snap-confine
-    sudo apt-get -q -y install build-essential libncurses5-dev git bzr cvs mercurial subversion libc6:i386 unzip bc
-    sudo apt-get -q -y autoremove
-    sudo apt-get -q -y clean
+    sudo apt update
+    sudo apt install build-essential libncurses5-dev git libc6:i386 unzip bc
+    sudo apt autoremove
+    sudo apt clean
 
     # Clone the master buildroot and MyBookLive-buildroot repos
     git clone https://github.com/buildroot/buildroot.git
