@@ -11,8 +11,8 @@ Welcome to the MyBookLive-buildroot wiki!
     git clone https://github.com/goldstar611/MyBookLive-buildroot.git
 
     # Copy the MyBookLive defconfig and board package into buildroot directory
-    cp -R MyBookLive-buildroot/configs/* buildroot/
-    cp -R MyBookLive-buildroot/board/* buildroot/
+    cp -R MyBookLive-buildroot/configs/* buildroot/configs
+    cp -R MyBookLive-buildroot/board/* buildroot/board
 
     # Get additional dependencies for make gconfig
     sudo apt-get install libgtk2.0-dev libglib2.0-dev libglade2-dev
