@@ -34,3 +34,8 @@ Welcome to the MyBookLive-buildroot wiki!
     # After adjusting all build options you should make the top level target
     # You should never use make -jN with Buildroot: Instead, configure the BR2_JLEVEL option
     make
+
+    # If you are building with gcc6 and receive the following error:
+    # arch/powerpc/kernel/ptrace.c:407:24: warning: index 32 denotes an offset greater than size of 'u64[32][0] {aka long long unsigned int[32][0]}' [-Warray-bounds] offsetof(struct thread_fp_state, fpr[32][0]));
+    # Then you need to apply patch 35b7ce4f8f290794d3b89db7461e8c568b5defa1 
+    # See https://lists.debian.org/debian-gcc/2016/08/msg00137.html for the patch
